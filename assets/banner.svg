@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Skill Radar</title><desc id="desc">150 skills across 15 topics. Find the right skill for your next task.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#312e81"/></linearGradient></defs>
+<rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+<circle cx="1070" cy="70" r="150" fill="#6366f1" opacity=".15"/><circle cx="1000" cy="315" r="150" fill="#14b8a6" opacity=".12"/>
+<text x="64" y="67" font-family="sans-serif" font-size="16" letter-spacing="4" fill="#5eead4">CURATED FOR YOUR NEXT TASK</text>
+<text x="60" y="145" font-family="sans-serif" font-size="64" font-weight="700" fill="white">Skill Radar</text>
+<text x="64" y="195" font-family="sans-serif" font-size="24" fill="#cbd5e1">Find useful workflows. Read the source. Build with confidence.</text>
+<rect x="64" y="239" width="170" height="46" rx="23" fill="#6366f1"/><text x="149" y="269" text-anchor="middle" font-family="sans-serif" font-size="18" fill="white">150 SKILLS</text>
+<rect x="250" y="239" width="170" height="46" rx="23" fill="#0f766e"/><text x="335" y="269" text-anchor="middle" font-family="sans-serif" font-size="18" fill="white">15 TOPICS</text>
+<text x="450" y="269" font-family="sans-serif" font-size="18" fill="#cbd5e1">Sources with over 20k GitHub stars</text>
+</svg>
