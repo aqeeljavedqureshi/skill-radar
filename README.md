@@ -32,7 +32,7 @@ New to skills? Try the [five-minute first exercise](docs/GETTING_STARTED.md#your
 | Business user | [Business path](guides/STARTER_PATHS.md#business-users) | A proposal, procedure, or process map |
 | Researcher | [Research path](guides/STARTER_PATHS.md#researchers) | A sourced review, bibliography, or analysis plan |
 
-**15 detailed skill cards** explain inputs, outputs, setup effort, dependencies, compatibility, example prompts, and result checks. [Team leads: how to pilot a bundle](guides/STARTER_PATHS.md#team-leads).
+**Skill names link directly to their original source repositories.** This repo contains curated links, brief descriptions, and navigation; installation instructions stay with the original authors. [Team leads: how to pilot a bundle](guides/STARTER_PATHS.md#team-leads).
 
 **Evidence status:** source inspected; installation and task execution **not tested**. Compatibility claims are attributed to the source, not independently certified. [Understand labels and review dates →](docs/EVIDENCE.md)
 

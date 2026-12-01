@@ -28,6 +28,8 @@ The included script checks local catalog consistency, counts, metadata, CSV pari
 
 Keep the initial 150-entry edition and its 10-per-topic coverage. For future editions, prioritize distinct reader needs over a fixed quota; never add overlapping entries solely to hit a number. Change edition counts and validation explicitly when expanding scope.
 
-Maintain five role paths and 15 featured cards as a curated entry layer. For each featured skill, update the card and data/featured.json together: audience, tags, inputs, outputs, setup effort, dependencies, attributed compatibility, example prompt, verification, and separate review/test dates. Read the pinned source before editing substantive claims. Null test dates mean not tested.
+Maintain five role paths and 15 featured selections as a curated entry layer. For each featured skill, update the direct source links and data/featured.json together: audience, tags, inputs, outputs, setup effort, dependencies, attributed compatibility, example prompt, verification, and separate review/test dates. Read the pinned source before editing substantive claims. Null test dates mean not tested.
 
 When changing a source, inspect deprecation/migration notices and label moves or deprecations with evidence. Do not refresh star dates as a side effect of a writing edit. Follow [evidence definitions](EVIDENCE.md) for installation and task test records.
+
+Skill Radar is a link directory. Link each skill name to the original author's skill file or folder. Keep local pages for topic navigation and audience guidance only; do not recreate skill pages here.

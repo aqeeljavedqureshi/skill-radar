@@ -13,17 +13,17 @@
 | Task tested | A recorded task was run against explicit acceptance criteria | General superiority across other tasks |
 | Not tested | No such test has been performed by this catalog | A failure or negative quality judgment |
 
-The current catalog has source inspection evidence. **No installation or task-execution tests are claimed.** Featured cards expose null test dates in [featured.json](../data/featured.json), rather than presenting missing tests as passes.
+The current catalog has source inspection evidence. **No installation or task-execution tests are claimed.** Featured metadata records expose null test dates in [featured.json](../data/featured.json), rather than presenting missing tests as passes.
 
 ## Read the dates
 
-Repository star checks, source reviews, installation tests, and task tests are separate events. Featured-card review dates refer to the pinned source snapshot. They do not mean the upstream default branch was freshly audited. The star snapshot remains dated 1 December 2026.
+Repository star checks, source reviews, installation tests, and task tests are separate events. Featured-entry review dates refer to the pinned source snapshot. They do not mean the upstream default branch was freshly audited. The star snapshot remains dated 1 December 2026.
 
 Future lifecycle labels should include **active at review**, **moved**, **deprecated**, or **status not rechecked**, with a dated source link. Do not infer maintenance status from stars. When a source moves or deprecates a skill, label the affected entry and link the notice before suggesting a replacement.
 
 ## Record a real test
 
-For an installation or task test, record: source commit, date, agent/version, model, operating system, dependencies, input fixture, expected result, observed result, limitations, and reviewer. Remove secrets and private data from fixtures. Update the card and machine-readable record together.
+For an installation or task test, record: source commit, date, agent/version, model, operating system, dependencies, input fixture, expected result, observed result, limitations, and reviewer. Remove secrets and private data from fixtures. Update the listing and machine-readable record together.
 
 Setup effort labels are editorial estimates: low means a supplied-context exercise mainly uses instructions; moderate means project access or local helpers; higher means a specialized environment or multiple services. Account requirements and paid usage depend on the actual host and optional integrations.
 

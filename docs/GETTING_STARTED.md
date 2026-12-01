@@ -6,9 +6,9 @@ A skill is a folder of reusable agent instructions, usually headed by `SKILL.md`
 
 ## Your first skill in five minutes
 
-This is a short exercise **after setup**, not a promise that installation takes five minutes. Use [doc-coauthoring](../guides/skills/doc-coauthoring.md) for a task that does not need a codebase or external account.
+This is a short exercise **after setup**, not a promise that installation takes five minutes. Use [doc-coauthoring](https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/doc-coauthoring/SKILL.md) for a task that does not need a codebase or external account.
 
-1. Open the card's source and collection setup guide. Install the skill for a supported host, including required resources.
+1. Open the linked original skill and the [author's setup guide](https://github.com/anthropics/skills#readme). Install the skill for a supported host, including required resources.
 2. Confirm your agent can load `doc-coauthoring`. If it cannot, resolve installation first.
 3. Paste the example below and answer the skill's relevant questions.
 4. Ask a fresh reader to identify the decision, owner, and next step. Revise unclear parts.

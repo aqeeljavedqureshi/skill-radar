@@ -45,9 +45,9 @@ catalog = {s['name']: s for s in skills}
 for f in featured:
     assert f['name'] in catalog and f['source_url'] == catalog[f['name']]['source_url']
     assert f['tags'] and f['inputs'] and f['outputs'] and f['example_prompt']
-    card = (root / 'guides/skills' / (f['name'] + '.md')).read_text()
-    assert f['source_url'] in card and f['example_prompt'] in card
+    for guide in ('STARTER_PATHS.md', 'GOALS.md'):
+        assert f['source_url'] in (root / 'guides' / guide).read_text()
     for field in ('source_reviewed_on', 'installation_tested_on', 'task_tested_on'):
         assert f[field] is None or re.fullmatch(r'\d{4}-\d{2}-\d{2}', f[field])
-print('PASS: 15 featured cards across five audiences; source links and prompts consistent.')
+print('PASS: 15 featured selections across five audiences; direct source links consistent.')
 print(f'PASS: {len(skills)} unique skills; {len(counts)} topics with 10 each; {len(repos)} qualified source collections; CSV and local links consistent.')
