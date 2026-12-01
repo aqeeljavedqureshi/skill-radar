@@ -23,3 +23,11 @@ The existing data is a dated snapshot. Do not change dates without repeating the
 ## Validation scope
 
 The included script checks local catalog consistency, counts, metadata, CSV parity, and local link targets. It does not execute third-party skills, audit their scripts, refresh star counts, or check remote availability. Record those checks separately when performed.
+
+## Maintain audience guidance
+
+Keep the initial 150-entry edition and its 10-per-topic coverage. For future editions, prioritize distinct reader needs over a fixed quota; never add overlapping entries solely to hit a number. Change edition counts and validation explicitly when expanding scope.
+
+Maintain five role paths and 15 featured cards as a curated entry layer. For each featured skill, update the card and data/featured.json together: audience, tags, inputs, outputs, setup effort, dependencies, attributed compatibility, example prompt, verification, and separate review/test dates. Read the pinned source before editing substantive claims. Null test dates mean not tested.
+
+When changing a source, inspect deprecation/migration notices and label moves or deprecations with evidence. Do not refresh star dates as a side effect of a writing edit. Follow [evidence definitions](EVIDENCE.md) for installation and task test records.

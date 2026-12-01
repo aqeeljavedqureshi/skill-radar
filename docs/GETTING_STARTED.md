@@ -4,6 +4,31 @@
 
 A skill is a folder of reusable agent instructions, usually headed by `SKILL.md`, with optional scripts, templates, and references. This catalog links to those folders; it does not bundle or install them.
 
+## Your first skill in five minutes
+
+This is a short exercise **after setup**, not a promise that installation takes five minutes. Use [doc-coauthoring](../guides/skills/doc-coauthoring.md) for a task that does not need a codebase or external account.
+
+1. Open the card's source and collection setup guide. Install the skill for a supported host, including required resources.
+2. Confirm your agent can load `doc-coauthoring`. If it cannot, resolve installation first.
+3. Paste the example below and answer the skill's relevant questions.
+4. Ask a fresh reader to identify the decision, owner, and next step. Revise unclear parts.
+
+```text
+Use doc-coauthoring to help draft a one-page proposal.
+Audience: our five-person support team.
+Problem: urgent cases get lost between shifts.
+Proposal: a 10-minute handoff at 9 AM each workday.
+Owner: the incoming shift lead.
+Constraint: use our existing ticket board; no new software.
+Output: a short draft explaining the problem, proposed routine,
+responsibilities, and a two-week trial.
+Ask about missing facts. Do not invent evidence of improvement.
+```
+
+**Expected result:** a readable proposal plus any unresolved questions. Success means an unfamiliar reader understands what is proposed and what the trial should measure. This is an illustrative exercise; Skill Radar has not executed it.
+
+Next, choose an [audience path](../guides/STARTER_PATHS.md) or a [specific goal](../guides/GOALS.md).
+
 ## Choose and inspect
 
 1. Pick the topic closest to your actual task.

@@ -10,7 +10,7 @@
 [![Topics](https://img.shields.io/badge/Topics-15-14b8a6?style=for-the-badge)](#explore-by-topic)
 [![Threshold](https://img.shields.io/badge/Source_repos-over_20k_stars-f59e0b?style=for-the-badge)](SOURCES.md)
 
-[**Explore skills**](#explore-by-topic) · [**Start here**](docs/GETTING_STARTED.md) · [**Check the evidence**](SOURCES.md) · [**Contribute**](CONTRIBUTING.md)
+[**Explore skills**](#explore-by-topic) · [**Choose your path**](guides/STARTER_PATHS.md) · [**Check the evidence**](SOURCES.md) · [**Contribute**](CONTRIBUTING.md)
 
 </div>
 
@@ -18,15 +18,23 @@ Find reusable instructions for coding, design, product, marketing, operations, a
 
 > **What “popular” means here:** every source repository had **more than 20,000 GitHub stars** when checked on **1 December 2026 (Asia/Riyadh)**, plus linked community discussion or independent coverage. Individual skills do not have separate GitHub star counts. This is a curated popularity snapshot, not a ranking by recent star growth or a claim that all 150 skills are independently trending.
 
-## A useful first skill
+## Start with your goal
 
-| Your next task | Start with | Why |
+**[Find a skill by task →](guides/GOALS.md)** · **[Compare overlapping skills →](guides/COMPARISONS.md)**
+
+New to skills? Try the [five-minute first exercise](docs/GETTING_STARTED.md#your-first-skill-in-five-minutes). Already know your role? Choose a small starter path:
+
+| You are | Start here | First useful outcome |
 |---|---|---|
-| Improve a React application | [React best practices](topics/frontend-interface-design.md) | Performance guidance from Vercel’s collection |
-| Turn an idea into a plan | [Brainstorming](topics/planning-delivery.md) | Clarify the design before implementation |
-| Define a product feature | [Create PRD](topics/product-discovery-strategy.md) | Capture scope and product decisions |
-| Improve a landing page | [CRO](topics/seo-conversion-optimization.md) | Find friction in the conversion journey |
-| Make a reusable workflow | [Skill creator](topics/ai-agents-skill-engineering.md) | Author and evaluate a new skill |
+| Developer | [Developer path](guides/STARTER_PATHS.md#developers) | A design, bug diagnosis, or React review |
+| Product manager | [Product path](guides/STARTER_PATHS.md#product-managers) | An interview guide, shortlist, or PRD |
+| Marketer or creator | [Marketing path](guides/STARTER_PATHS.md#marketers-and-creators) | Positioning, page copy, or conversion hypotheses |
+| Business user | [Business path](guides/STARTER_PATHS.md#business-users) | A proposal, procedure, or process map |
+| Researcher | [Research path](guides/STARTER_PATHS.md#researchers) | A sourced review, bibliography, or analysis plan |
+
+**15 detailed skill cards** explain inputs, outputs, setup effort, dependencies, compatibility, example prompts, and result checks. [Team leads: how to pilot a bundle](guides/STARTER_PATHS.md#team-leads).
+
+**Evidence status:** source inspected; installation and task execution **not tested**. Compatibility claims are attributed to the source, not independently certified. [Understand labels and review dates →](docs/EVIDENCE.md)
 
 ## Explore by topic
 
@@ -85,7 +93,7 @@ The counts below are a dated snapshot, not live badges. [Sources and community e
 
 ## For builders and curators
 
-- [JSON catalog](data/skills.json) · [CSV catalog](data/skills.csv) · [Repository evidence](data/repositories.json)
+- [Featured skill metadata](data/featured.json) · [JSON catalog](data/skills.json) · [CSV catalog](data/skills.csv) · [Repository evidence](data/repositories.json)
 - [Contribution guide](CONTRIBUTING.md) · [Maintenance guide](docs/MAINTENANCE.md)
 - Run `python scripts/validate.py` to check counts, uniqueness, source references, and documentation links.
 

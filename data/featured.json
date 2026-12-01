@@ -1,0 +1,392 @@
+[
+  {
+    "name": "brainstorming",
+    "skill_name": "brainstorming",
+    "audience": "Developers",
+    "tags": [
+      "Planning",
+      "requirements",
+      "design"
+    ],
+    "best_for": "An idea with unresolved scope or behavior",
+    "inputs": "Goal, project context, constraints, and decisions already made",
+    "outputs": "An agreed design and a handoff into implementation planning",
+    "setup_effort": "Moderate — install the Superpowers workflow",
+    "dependencies": "Repository access; writing-plans is the next workflow step; optional visual tooling needs its own setup",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "Superpowers supports multiple coding agents through host-specific installation; this card is not a host compatibility test"
+    },
+    "source_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use brainstorming to clarify a saved-search feature. Ask about unresolved behavior, compare approaches, and produce a design for approval before implementation.",
+    "verification": "Check that the design captures confirmed decisions and does not turn assumptions into requirements."
+  },
+  {
+    "name": "systematic-debugging",
+    "skill_name": "systematic-debugging",
+    "audience": "Developers",
+    "tags": [
+      "Debugging",
+      "tests",
+      "root cause"
+    ],
+    "best_for": "A reproducible failure or unexplained application behavior",
+    "inputs": "Reproduction steps, error logs, relevant code, and recent changes",
+    "outputs": "Evidence for a root cause, a focused fix, and a regression check",
+    "setup_effort": "Moderate — needs a runnable project",
+    "dependencies": "Shell, repository files, and the project's test/runtime dependencies",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "Superpowers host-specific installation; commands depend on the project"
+    },
+    "source_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use systematic-debugging on this failing checkout test. Reproduce it, test one hypothesis at a time, and show evidence before proposing a fix.",
+    "verification": "Repeat the original reproduction and run the relevant regression tests."
+  },
+  {
+    "name": "react-best-practices",
+    "skill_name": "vercel-react-best-practices",
+    "audience": "Developers",
+    "tags": [
+      "React",
+      "Next.js",
+      "performance"
+    ],
+    "best_for": "Reviewing React performance or a slow Next.js route",
+    "inputs": "Components, data-fetching code, framework version, and performance symptoms",
+    "outputs": "Prioritized findings tied to code and applicable performance rules",
+    "setup_effort": "Low for review; moderate for measurement",
+    "dependencies": "Source files and bundled rule references; project tools for measured comparisons",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "React and Next.js guidance; host support is author-reported by the collection, not tested here"
+    },
+    "source_url": "https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/react-best-practices/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use vercel-react-best-practices to review src/checkout. Identify waterfalls and unnecessary client work. Give file references and a measurement plan before changes.",
+    "verification": "Confirm rules apply to the installed framework version and compare actual measurements."
+  },
+  {
+    "name": "create-prd",
+    "skill_name": "create-prd",
+    "audience": "Product managers",
+    "tags": [
+      "PRD",
+      "requirements",
+      "scope"
+    ],
+    "best_for": "Aligning a team around the first version of a feature",
+    "inputs": "User problem, target audience, evidence, scope, and intended outcome",
+    "outputs": "A concise PRD with clear product decisions and open questions",
+    "setup_effort": "Low — instructions-led drafting",
+    "dependencies": "A skill-capable host and supplied product context; no external account needed for the drafting example",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "Collection designed for Claude Code and Cowork; other assistants require compatible skill loading"
+    },
+    "source_url": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/create-prd/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use create-prd for saved searches. Our users repeat the same filters weekly. Draft the smallest useful release and flag decisions that need evidence.",
+    "verification": "Check scope, audience, value proposition, and unresolved decisions with the delivery team."
+  },
+  {
+    "name": "interview-script",
+    "skill_name": "interview-script",
+    "audience": "Product managers",
+    "tags": [
+      "Discovery",
+      "interviews",
+      "customers"
+    ],
+    "best_for": "Preparing customer interviews before deciding what to build",
+    "inputs": "Research question, participant profile, assumptions, and interview duration",
+    "outputs": "A structured interview guide with behavioral questions",
+    "setup_effort": "Low — instructions-led drafting",
+    "dependencies": "Supplied research context; recording and transcript tools are separate",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "Collection designed for Claude Code and Cowork; other assistants require compatible skill loading"
+    },
+    "source_url": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/interview-script/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use interview-script to prepare a 30-minute interview about repeated report filtering. Focus on past behavior and avoid pitching our proposed feature.",
+    "verification": "Remove leading questions and ensure each section informs a real product decision."
+  },
+  {
+    "name": "prioritize-features",
+    "skill_name": "prioritize-features",
+    "audience": "Product managers",
+    "tags": [
+      "Backlog",
+      "prioritization",
+      "roadmap"
+    ],
+    "best_for": "Choosing which backlog items deserve attention next",
+    "inputs": "Feature list, outcome, constraints, effort estimates, and supporting evidence",
+    "outputs": "A ranked shortlist with trade-offs and uncertainty",
+    "setup_effort": "Low — instructions-led analysis",
+    "dependencies": "Backlog access; prioritization-frameworks is referenced for framework selection",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "Collection designed for Claude Code and Cowork; other assistants require compatible skill loading"
+    },
+    "source_url": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-features/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use prioritize-features on these eight ideas. Rank the top five against retention and a six-week budget. Identify missing estimates instead of inventing them.",
+    "verification": "Challenge rankings against evidence and show how uncertain assumptions affect the order."
+  },
+  {
+    "name": "product-marketing",
+    "skill_name": "product-marketing",
+    "audience": "Marketers and creators",
+    "tags": [
+      "Positioning",
+      "ICP",
+      "brand context"
+    ],
+    "best_for": "Establishing shared context before writing marketing assets",
+    "inputs": "Product facts, audience, alternatives, customer language, and proof",
+    "outputs": "A reusable product marketing context document",
+    "setup_effort": "Low — instructions and file access",
+    "dependencies": "File access for .agents/product-marketing.md; actual product evidence",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "Collection reports support for Claude Code, Codex, Cursor, Windsurf, and compatible hosts; not tested here"
+    },
+    "source_url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/product-marketing/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use product-marketing to create context for our reporting tool. Interview me about the audience and evidence. Mark claims that still need proof.",
+    "verification": "Confirm the document represents real customers and approved claims before downstream writing."
+  },
+  {
+    "name": "copywriting",
+    "skill_name": "copywriting",
+    "audience": "Marketers and creators",
+    "tags": [
+      "Copywriting",
+      "landing pages",
+      "messaging"
+    ],
+    "best_for": "Drafting or rewriting marketing page copy",
+    "inputs": "Audience, offer, page purpose, proof points, and desired action",
+    "outputs": "Page copy with a clear message and call to action",
+    "setup_effort": "Low — instructions-led drafting",
+    "dependencies": "Supplied brief; reads shared product-marketing context when present",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "Collection reports support for compatible skill hosts; not tested here"
+    },
+    "source_url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/copywriting/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use copywriting to draft our reporting-tool homepage. Target operations managers, use only these proof points, and make booking a demo the primary action.",
+    "verification": "Check every claim against evidence and ask a target reader what action the page invites."
+  },
+  {
+    "name": "cro",
+    "skill_name": "cro",
+    "audience": "Marketers and creators",
+    "tags": [
+      "CRO",
+      "landing pages",
+      "conversion"
+    ],
+    "best_for": "Diagnosing friction on an existing marketing page or lead form",
+    "inputs": "Page content or URL, audience, conversion goal, and available analytics",
+    "outputs": "Prioritized changes and testable conversion hypotheses",
+    "setup_effort": "Low with supplied content; moderate with connected analytics",
+    "dependencies": "Bundled references; browser or analytics access only when required by the task",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "Collection reports support for compatible skill hosts; not tested here"
+    },
+    "source_url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/cro/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use cro on the attached landing page. Our goal is qualified demo requests. Rank three changes and define what evidence would justify each.",
+    "verification": "Treat uplift as a hypothesis; verify with a suitable experiment rather than a prediction."
+  },
+  {
+    "name": "doc-coauthoring",
+    "skill_name": "doc-coauthoring",
+    "audience": "Business users",
+    "tags": [
+      "Writing",
+      "proposals",
+      "documentation"
+    ],
+    "best_for": "Writing a proposal or internal document that others must understand",
+    "inputs": "Audience, decision, rough notes, constraints, and supporting facts",
+    "outputs": "A refined document with reader-comprehension feedback",
+    "setup_effort": "Low — instructions-led writing",
+    "dependencies": "A Claude-oriented host; a fresh reader session or subagent for the reader-testing stage",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "Anthropic skill designed for Claude; other hosts not verified here"
+    },
+    "source_url": "https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/doc-coauthoring/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use doc-coauthoring to turn these notes into a one-page proposal for a weekly support review. Ask for missing context and test whether a fresh reader can understand it.",
+    "verification": "Ask a reader without prior context to identify the decision, owner, and next step."
+  },
+  {
+    "name": "knowledge-ops",
+    "skill_name": "knowledge-ops",
+    "audience": "Business users",
+    "tags": [
+      "SOPs",
+      "runbooks",
+      "knowledge management"
+    ],
+    "best_for": "Creating or cleaning up operational procedures",
+    "inputs": "Existing procedures, named owners, inputs, outcomes, and escalation rules",
+    "outputs": "SOP drafts, completeness findings, and knowledge-base hygiene results",
+    "setup_effort": "Moderate — local scripts",
+    "dependencies": "Python helper scripts and local document access; inspect source setup before running",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "Source lists Claude Code, Codex CLI, Cursor, Antigravity, OpenCode, and Gemini CLI; author-reported only"
+    },
+    "source_url": "https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/business-operations/skills/knowledge-ops/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use knowledge-ops to audit these three onboarding procedures. Find missing owners, verification steps, and escalation paths. Propose edits before applying them.",
+    "verification": "Have an operator follow the procedure and verify that each step has an observable outcome."
+  },
+  {
+    "name": "process-mapper",
+    "skill_name": "process-mapper",
+    "audience": "Business users",
+    "tags": [
+      "Operations",
+      "process mapping",
+      "bottlenecks"
+    ],
+    "best_for": "Finding where work waits across a business process",
+    "inputs": "Steps, owners, handoffs, timestamps, and known exceptions",
+    "outputs": "A process map and evidence-based bottleneck analysis",
+    "setup_effort": "Moderate — local scripts",
+    "dependencies": "Python helper scripts and usable process or timing data",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "Source lists Claude Code, Codex CLI, Cursor, Antigravity, OpenCode, and Gemini CLI; author-reported only"
+    },
+    "source_url": "https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/business-operations/skills/process-mapper/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use process-mapper on this vendor-onboarding log. Separate work time from waiting time and identify the largest delay with supporting records.",
+    "verification": "Walk through the map with process owners and verify timing assumptions against the original log."
+  },
+  {
+    "name": "literature-review",
+    "skill_name": "literature-review",
+    "audience": "Researchers",
+    "tags": [
+      "Research",
+      "literature",
+      "evidence synthesis"
+    ],
+    "best_for": "Planning or drafting a bounded research synthesis",
+    "inputs": "Research question, databases, date range, eligibility rules, and available papers",
+    "outputs": "A documented search and screening trail with a sourced synthesis",
+    "setup_effort": "Higher — local tools and network",
+    "dependencies": "Python 3.10+ and requests; network searches; optional PDF export needs Pandoc and XeLaTeX; optional services may need accounts",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "Collection reports open Agent Skills host support; shell and network capabilities are needed for full workflow; not tested here"
+    },
+    "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/literature-review/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use literature-review to plan a scoping review on retrieval evaluation. Define eligibility and search queries first. Record coverage limits and keep unsupported claims out.",
+    "verification": "Check search coverage, full-text eligibility, and claim-to-source links; this does not automate an exhaustive review."
+  },
+  {
+    "name": "citation-management",
+    "skill_name": "citation-management",
+    "audience": "Researchers",
+    "tags": [
+      "Citations",
+      "BibTeX",
+      "DOI verification"
+    ],
+    "best_for": "Checking references or preparing a bibliography",
+    "inputs": "DOIs, titles, existing references, and desired citation format",
+    "outputs": "Verified metadata, unresolved-reference flags, and BibTeX records",
+    "setup_effort": "Moderate — Python and network",
+    "dependencies": "Python 3.9+ with requests; scholarly for Google Scholar; database network access; some higher-rate options use credentials",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "Collection reports open Agent Skills host support; required tools vary by host; not tested here"
+    },
+    "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/citation-management/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use citation-management to verify these ten DOIs and generate BibTeX. Flag unresolved records and show the metadata source for each.",
+    "verification": "Compare titles, authors, dates, and identifiers with authoritative records; a valid DOI does not prove a claim."
+  },
+  {
+    "name": "statistical-analysis",
+    "skill_name": "statistical-analysis",
+    "audience": "Researchers",
+    "tags": [
+      "Statistics",
+      "Python",
+      "hypothesis tests"
+    ],
+    "best_for": "Choosing an analysis for a defined research question",
+    "inputs": "Dataset, variable dictionary, sampling design, outcome, and missing-data context",
+    "outputs": "An analysis plan, diagnostics, estimates, and uncertainty reporting",
+    "setup_effort": "Higher — scientific Python environment",
+    "dependencies": "Python 3.12+ and the source's documented isolated environment; install the specified scientific packages",
+    "compatibility": {
+      "status": "author-reported-or-source-inferred",
+      "notes": "Requires a host able to run the documented Python workflow; cross-host execution not tested here"
+    },
+    "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/statistical-analysis/SKILL.md",
+    "source_reviewed_on": "2026-12-01",
+    "review_scope": "Pinned catalog source; not a fresh audit of the upstream default branch",
+    "installation_tested_on": null,
+    "task_tested_on": null,
+    "example_prompt": "Use statistical-analysis to plan a comparison between these two groups. Check sampling units and assumptions before choosing a test. Report uncertainty and limitations.",
+    "verification": "Inspect design assumptions, data handling, effect sizes, and reproducibility with an appropriate domain reviewer."
+  }
+]

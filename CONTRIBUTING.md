@@ -19,3 +19,9 @@ python scripts/validate.py
 ```
 
 Keep descriptions short, concrete, and useful. Credit original authors and link to their work rather than copying their skill instructions.
+
+## Improve a reader's decision
+
+For a featured card, include the intended audience, search tags, best-fit task, required inputs, expected output, setup effort, dependencies, compatibility evidence, one realistic prompt, and a result check. Update the matching entry in data/featured.json. Explain how it differs from related skills.
+
+Keep source-review dates separate from installation and task-test dates. Do not claim a test without a reproducible record. See [evidence labels](docs/EVIDENCE.md). Suggest new skills because they solve a distinct reader problem, not to fill a quota.
