@@ -10,7 +10,7 @@ Open a pull request with:
 - The topic it belongs in and which entry it should replace.
 - Relevant compatibility, dependency, licensing, or deprecation notes.
 
-The repository must have **more than 20,000 stars**. Stars and discussion qualify the collection; never imply that an individual file has its own stars. Avoid duplicated skills, renamed copies, affiliate links, and unsupported performance claims.
+The repository must have **more than 10,000 stars**. Stars and discussion qualify the collection; never imply that an individual file has its own stars. Avoid duplicated skills, renamed copies, affiliate links, and unsupported performance claims.
 
 Update the JSON, CSV, topic page, and evidence together. Follow [maintenance instructions](docs/MAINTENANCE.md) and run:
 

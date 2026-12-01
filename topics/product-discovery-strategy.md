@@ -4,45 +4,32 @@
 
 Turn customer evidence into product direction, requirements, and prioritization.
 
-**10 skills · repository stars checked 2026-12-01 (Riyadh).** Stars belong to the source collection, not the individual skill.
+**21 skills · repository stars checked 2026-12-01 (Riyadh).** Stars belong to the source collection, not the individual skill.
 
 | Skill | Use it to | Source collection · stars |
 |---|---|---|
-| [create-prd](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/create-prd/SKILL.md) | Turn product decisions into a concise requirements document. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,420** |
-| [interview-script](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/interview-script/SKILL.md) | Prepare customer interviews focused on real behavior and unmet needs. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,420** |
-| [summarize-interview](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/summarize-interview/SKILL.md) | Extract customer needs, satisfaction signals, and follow-up actions. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,420** |
-| [opportunity-solution-tree](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/opportunity-solution-tree/SKILL.md) | Map outcomes to opportunities, solutions, and experiments. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,420** |
-| [prioritize-features](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-features/SKILL.md) | Rank feature ideas by impact, effort, risk, and alignment. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,420** |
-| [product-strategy](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/product-strategy/SKILL.md) | Connect product vision, audience, differentiation, and growth choices. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,420** |
-| [product-vision](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/product-vision/SKILL.md) | Create a shared direction that guides product decisions. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,420** |
-| [outcome-roadmap](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/outcome-roadmap/SKILL.md) | Reframe delivery roadmaps around customer and business outcomes. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,420** |
-| [user-stories](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/user-stories/SKILL.md) | Write focused stories with explicit acceptance criteria. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,420** |
-| [market-sizing](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research/skills/market-sizing/SKILL.md) | Estimate addressable markets using complementary sizing approaches. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,420** |
+| [to-questionnaire](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/to-questionnaire/SKILL.md) | Turn a decision you can't fully answer into a questionnaire for someone else to fill in. | [mattpocock/skills](https://github.com/mattpocock/skills) · **336,689** |
+| [to-spec](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/to-spec/SKILL.md) | Turn a discussion into a specification and publish it to the issue tracker. | [mattpocock/skills](https://github.com/mattpocock/skills) · **336,689** |
+| [to-tickets](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/to-tickets/SKILL.md) | Break a specification into small tickets with explicit dependencies. | [mattpocock/skills](https://github.com/mattpocock/skills) · **336,689** |
+| [idea-refine](https://github.com/addyosmani/agent-skills/blob/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills/idea-refine/SKILL.md) | Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · **121,710** |
+| [interview-me](https://github.com/addyosmani/agent-skills/blob/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills/interview-me/SKILL.md) | Interview the requester to resolve intent before planning work. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · **121,710** |
+| [customer-research](https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/customer-research/SKILL.md) | Collect and interpret customer evidence without overstating it. | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · **63,682** |
+| [brainstorm-experiments-existing](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/brainstorm-experiments-existing/SKILL.md) | Design experiments to test assumptions for an existing product — prototypes, A/B tests, spikes, and other low-effort validation methods. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
+| [competitor-analysis](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research/skills/competitor-analysis/SKILL.md) | Analyze competitors with strengths, weaknesses, and differentiation opportunities. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
+| [create-prd](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/create-prd/SKILL.md) | Turn product decisions into a concise requirements document. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
+| [customer-journey-map](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research/skills/customer-journey-map/SKILL.md) | Create an end-to-end customer journey map with stages, touchpoints, emotions, pain points, and opportunities. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
+| [identify-assumptions-existing](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/identify-assumptions-existing/SKILL.md) | Identify risky assumptions for a feature idea in an existing product across Value, Usability, Viability, and Feasibility. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
+| [interview-script](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/interview-script/SKILL.md) | Prepare customer interviews focused on real behavior and unmet needs. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
+| [lean-canvas](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/lean-canvas/SKILL.md) | Generate a Lean Canvas with problem, solution, metrics, cost structure, UVP, unfair advantage, channels, segments, and revenue. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
+| [market-sizing](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research/skills/market-sizing/SKILL.md) | Estimate addressable markets using complementary sizing approaches. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
+| [opportunity-solution-tree](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/opportunity-solution-tree/SKILL.md) | Map outcomes to opportunities, solutions, and experiments. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
+| [outcome-roadmap](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/outcome-roadmap/SKILL.md) | Reframe delivery roadmaps around customer and business outcomes. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
+| [prioritize-features](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-features/SKILL.md) | Rank feature ideas by impact, effort, risk, and alignment. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
+| [product-strategy](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/product-strategy/SKILL.md) | Connect product vision, audience, differentiation, and growth choices. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
+| [product-vision](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/product-vision/SKILL.md) | Create a shared direction that guides product decisions. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
+| [summarize-interview](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/summarize-interview/SKILL.md) | Extract customer needs, satisfaction signals, and follow-up actions. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
+| [user-stories](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/user-stories/SKILL.md) | Write focused stories with explicit acceptance criteria. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) · **28,431** |
 
 ## Try one
 
-Choose a skill above and read its source. Open the corresponding folder below for its supporting scripts, references, and licensing. Follow the collection’s installation guide; do not copy only `SKILL.md` if it references other files.
-
-- **create-prd**: [skill folder](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/create-prd) · [collection setup](https://github.com/phuryn/pm-skills#readme)
-- **interview-script**: [skill folder](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/interview-script) · [collection setup](https://github.com/phuryn/pm-skills#readme)
-- **summarize-interview**: [skill folder](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/summarize-interview) · [collection setup](https://github.com/phuryn/pm-skills#readme)
-- **opportunity-solution-tree**: [skill folder](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/opportunity-solution-tree) · [collection setup](https://github.com/phuryn/pm-skills#readme)
-- **prioritize-features**: [skill folder](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/prioritize-features) · [collection setup](https://github.com/phuryn/pm-skills#readme)
-- **product-strategy**: [skill folder](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-strategy) · [collection setup](https://github.com/phuryn/pm-skills#readme)
-- **product-vision**: [skill folder](https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-vision) · [collection setup](https://github.com/phuryn/pm-skills#readme)
-- **outcome-roadmap**: [skill folder](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/outcome-roadmap) · [collection setup](https://github.com/phuryn/pm-skills#readme)
-- **user-stories**: [skill folder](https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/user-stories) · [collection setup](https://github.com/phuryn/pm-skills#readme)
-- **market-sizing**: [skill folder](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-sizing) · [collection setup](https://github.com/phuryn/pm-skills#readme)
-
-## Give the agent context
-
-```text
-Use the installed <skill-name> skill for this task:
-Goal: <the outcome I need>
-Inputs: <files, links, or project context>
-Constraints: <scope, tools, budget, and permissions>
-Deliverable: <the artifact or change I expect>
-Verification: <how we will know the result is correct>
-```
-
-Descriptions summarize the source instructions; they are not execution benchmarks. Tool access and dependencies vary by skill.
+Read the linked original `SKILL.md` and its supporting files before installing. Follow the author’s collection instructions. The rows above are ordered by repository stars, not by measured skill quality.

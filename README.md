@@ -4,11 +4,11 @@
 
 # Skill Radar
 
-**150 practical AI agent skills · 15 topics · 7 popular source collections**
+**250 practical AI agent skills · 15 topics · 11 popular source collections**
 
-[![Skills](https://img.shields.io/badge/Skills-150-6366f1?style=for-the-badge)](#explore-by-topic)
+[![Skills](https://img.shields.io/badge/Skills-250-6366f1?style=for-the-badge)](#explore-by-topic)
 [![Topics](https://img.shields.io/badge/Topics-15-14b8a6?style=for-the-badge)](#explore-by-topic)
-[![Threshold](https://img.shields.io/badge/Source_repos-over_20k_stars-f59e0b?style=for-the-badge)](SOURCES.md)
+[![Threshold](https://img.shields.io/badge/Source_repos-over_10k_stars-f59e0b?style=for-the-badge)](SOURCES.md)
 
 [**Explore skills**](#explore-by-topic) · [**Choose your path**](guides/STARTER_PATHS.md) · [**Check the evidence**](SOURCES.md) · [**Contribute**](CONTRIBUTING.md)
 
@@ -16,7 +16,7 @@
 
 Find reusable instructions for coding, design, product, marketing, operations, and research. Each entry points to a real `SKILL.md`, explains its purpose, and credits its source collection.
 
-> **What “popular” means here:** every source repository had **more than 20,000 GitHub stars** when checked on **1 December 2026 (Asia/Riyadh)**, plus linked community discussion or independent coverage. Individual skills do not have separate GitHub star counts. This is a curated popularity snapshot, not a ranking by recent star growth or a claim that all 150 skills are independently trending.
+> **What “popular” means here:** every source repository had **more than 10,000 GitHub stars** when checked on **1 December 2026 (Asia/Riyadh)**, plus linked community discussion or independent coverage. Individual skills do not have separate GitHub star counts. This is a curated popularity snapshot, not a ranking by recent star growth or a claim that all 250 skills are independently trending.
 
 ## Start with your goal
 
@@ -38,25 +38,25 @@ New to skills? Try the [five-minute first exercise](docs/GETTING_STARTED.md#your
 
 ## Explore by topic
 
-Each topic has **10 unique entries**, purpose summaries, source links, and installation pointers. Entries appear in one topic only; related workflows may still overlap.
+Each topic has **at least 10 unique entries**, purpose summaries, source links, and installation pointers. Entries appear in one topic only; related workflows may still overlap. Skills within each topic are sorted by repository stars.
 
 | Topic | What you can do | Skills |
 |---|---|:---:|
-| [🧭 Planning & delivery](topics/planning-delivery.md) | Take work from an unclear request to an agreed plan, reviewed implementation, and verified finish. | 10 |
-| [🎨 Frontend & interface design](topics/frontend-interface-design.md) | Build accessible, intentional interfaces and improve React application architecture and performance. | 10 |
-| [🏗️ Backend & architecture](topics/backend-architecture.md) | Design services, data models, integrations, and migrations with explicit technical trade-offs. | 10 |
-| [🧪 Testing & debugging](topics/testing-debugging.md) | Reproduce failures, exercise applications, and gather evidence that changes work. | 10 |
-| [☁️ Cloud & DevOps](topics/cloud-devops.md) | Plan cloud infrastructure, delivery pipelines, and service reliability. | 10 |
-| [🔐 Security & privacy](topics/security-privacy.md) | Assess application, infrastructure, dependency, and agent security workflows. | 10 |
-| [🤖 AI agents & skill engineering](topics/ai-agents-skill-engineering.md) | Create reusable skills and reliable agent systems with clear tools, handoffs, and evaluations. | 10 |
-| [💡 Product discovery & strategy](topics/product-discovery-strategy.md) | Turn customer evidence into product direction, requirements, and prioritization. | 10 |
-| [📣 Marketing & growth](topics/marketing-growth.md) | Choose audiences, channels, launch approaches, and repeatable marketing activities. | 10 |
-| [🔎 SEO & conversion optimization](topics/seo-conversion-optimization.md) | Help people discover a product and complete meaningful conversion steps. | 10 |
-| [✍️ Content & creative production](topics/content-creative-production.md) | Produce writing, advertising concepts, and branded visual artifacts. | 10 |
-| [📚 Documents & knowledge management](topics/documents-knowledge-management.md) | Create useful files and maintain structured documentation and knowledge. | 10 |
-| [🏢 Business operations & leadership](topics/business-operations-leadership.md) | Support leadership, operating processes, customer health, and commercial planning. | 10 |
-| [📊 Data analysis & machine learning](topics/data-analysis-machine-learning.md) | Explore data and construct statistical and machine-learning workflows. | 10 |
-| [🔬 Scientific research & publishing](topics/scientific-research-publishing.md) | Frame questions, evaluate evidence, and communicate research with traceable sources. | 10 |
+| [🧭 Planning & delivery](topics/planning-delivery.md) | Take work from an unclear request to an agreed plan, reviewed implementation, and verified finish. | 22 |
+| [🎨 Frontend & interface design](topics/frontend-interface-design.md) | Build accessible, intentional interfaces and improve React application architecture and performance. | 17 |
+| [🏗️ Backend & architecture](topics/backend-architecture.md) | Design services, data models, integrations, and migrations with explicit technical trade-offs. | 18 |
+| [🧪 Testing & debugging](topics/testing-debugging.md) | Reproduce failures, exercise applications, and gather evidence that changes work. | 21 |
+| [☁️ Cloud & DevOps](topics/cloud-devops.md) | Plan cloud infrastructure, delivery pipelines, and service reliability. | 18 |
+| [🔐 Security & privacy](topics/security-privacy.md) | Assess application, infrastructure, dependency, and agent security workflows. | 14 |
+| [🤖 AI agents & skill engineering](topics/ai-agents-skill-engineering.md) | Create reusable skills and reliable agent systems with clear tools, handoffs, and evaluations. | 17 |
+| [💡 Product discovery & strategy](topics/product-discovery-strategy.md) | Turn customer evidence into product direction, requirements, and prioritization. | 21 |
+| [📣 Marketing & growth](topics/marketing-growth.md) | Choose audiences, channels, launch approaches, and repeatable marketing activities. | 16 |
+| [🔎 SEO & conversion optimization](topics/seo-conversion-optimization.md) | Help people discover a product and complete meaningful conversion steps. | 12 |
+| [✍️ Content & creative production](topics/content-creative-production.md) | Produce writing, advertising concepts, and branded visual artifacts. | 11 |
+| [📚 Documents & knowledge management](topics/documents-knowledge-management.md) | Create useful files and maintain structured documentation and knowledge. | 17 |
+| [🏢 Business operations & leadership](topics/business-operations-leadership.md) | Support leadership, operating processes, customer health, and commercial planning. | 12 |
+| [📊 Data analysis & machine learning](topics/data-analysis-machine-learning.md) | Explore data and construct statistical and machine-learning workflows. | 17 |
+| [🔬 Scientific research & publishing](topics/scientific-research-publishing.md) | Frame questions, evaluate evidence, and communicate research with traceable sources. | 17 |
 
 ## Use a skill in four steps
 
@@ -69,17 +69,21 @@ See the [getting-started guide](docs/GETTING_STARTED.md) for installation exampl
 
 ## Source collections
 
-The counts below are a dated snapshot, not live badges. [Sources and community evidence →](SOURCES.md)
+Sorted by repository stars; the counts below are a dated snapshot, not live badges. [Sources and community evidence →](SOURCES.md)
 
 | Collection | Repository stars | Selected skills |
 |---|---:|---:|
-| [obra/superpowers](https://github.com/obra/superpowers) | 330,742 | 13 |
-| [anthropics/skills](https://github.com/anthropics/skills) | 202,785 | 16 |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 63,603 | 26 |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,066 | 22 |
-| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | 35,237 | 5 |
-| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 30,712 | 58 |
-| [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | 28,420 | 10 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 336,689 | 20 |
+| [obra/superpowers](https://github.com/obra/superpowers) | 331,175 | 13 |
+| [anthropics/skills](https://github.com/anthropics/skills) | 202,984 | 16 |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 121,710 | 25 |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 63,682 | 34 |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 59,132 | 31 |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 41,723 | 20 |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | 35,269 | 5 |
+| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 30,735 | 58 |
+| [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | 28,431 | 18 |
+| [google/skills](https://github.com/google/skills) | 25,358 | 10 |
 
 ## How this list stays honest
 

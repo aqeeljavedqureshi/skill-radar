@@ -19,9 +19,9 @@ Start with diagnosis for an unexplained failure. Choose one primary TDD guide fo
 
 | Skill | Choose it when | Distinction |
 |---|---|---|
-| [create-prd](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/create-prd/SKILL.md) | The deliverable is product requirements | Product-specific structure and scope decisions |
 | [doc-coauthoring](https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/doc-coauthoring/SKILL.md) | The document needs iterative shaping for readers | Broad writing process with a reader-testing stage |
 | [knowledge-ops](https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/business-operations/skills/knowledge-ops/SKILL.md) | The deliverable is an operational procedure | Ownership, completeness, runbook checks, and upkeep |
+| [create-prd](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/create-prd/SKILL.md) | The deliverable is product requirements | Product-specific structure and scope decisions |
 
 A PRD can benefit from reader testing, but do not force two complete document workflows onto the same draft.
 

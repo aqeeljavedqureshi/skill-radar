@@ -1,83 +1,26 @@
 [
   {
-    "repository": "K-Dense-AI/scientific-agent-skills",
-    "stars": 59066,
-    "checked_on": "2026-12-01",
-    "timezone": "Asia/Riyadh",
-    "api_url": "https://api.github.com/repos/K-Dense-AI/scientific-agent-skills",
-    "commit": "4c84072e38c381581b8217a314211d24cc20a4d3",
-    "default_branch": "main",
+    "repository": "mattpocock/skills",
     "evidence": [
       {
-        "label": "Independent collection overview",
-        "url": "https://repoquarry.dev/projects/scientific-agent-skills"
+        "label": "Project discussion",
+        "url": "https://github.com/mattpocock/skills/issues"
       },
       {
-        "label": "Community coverage",
-        "url": "https://www.reddit.com/r/BestGitHubRepos/comments/1x7kpaz/scientific_agent_skills_turn_any_ai_agent_into_an/"
+        "label": "Independent engineering write-up",
+        "url": "https://github.com/mokevnin/agentic-coding-design-patterns/blob/main/book/en/matt-pocock-skills.md"
       }
-    ]
-  },
-  {
-    "repository": "alirezarezvani/claude-skills",
-    "stars": 30712,
+    ],
+    "stars": 336689,
     "checked_on": "2026-12-01",
     "timezone": "Asia/Riyadh",
-    "api_url": "https://api.github.com/repos/alirezarezvani/claude-skills",
-    "commit": "b0f2dfc1c27038155a910f7bc045d68b6e583a93",
-    "default_branch": "main",
-    "evidence": [
-      {
-        "label": "Independent collection review",
-        "url": "https://marktis.com/tools/alirezarezvani-claude-skills/"
-      },
-      {
-        "label": "Community coverage",
-        "url": "https://www.reddit.com/r/BestGitHubRepos/comments/1wwk1zn/388_readytouse_claude_code_skills_across_20/"
-      }
-    ]
-  },
-  {
-    "repository": "anthropics/skills",
-    "stars": 202785,
-    "checked_on": "2026-12-01",
-    "timezone": "Asia/Riyadh",
-    "api_url": "https://api.github.com/repos/anthropics/skills",
-    "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-    "default_branch": "main",
-    "evidence": [
-      {
-        "label": "Independent file-format audit",
-        "url": "https://www.solosoft.dev/post/agent-skills-validator-audit/"
-      },
-      {
-        "label": "Community discussion",
-        "url": "https://github.com/anthropics/skills/discussions/1092"
-      }
-    ]
-  },
-  {
-    "repository": "coreyhaines31/marketingskills",
-    "stars": 63603,
-    "checked_on": "2026-12-01",
-    "timezone": "Asia/Riyadh",
-    "api_url": "https://api.github.com/repos/coreyhaines31/marketingskills",
-    "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
-    "default_branch": "main",
-    "evidence": [
-      {
-        "label": "Independent collection review",
-        "url": "https://marktis.com/tools/marketingskills/"
-      },
-      {
-        "label": "Community coverage",
-        "url": "https://www.reddit.com/r/claudeskills/comments/1usn2da/46_marketing_skills_for_founders_and_product/"
-      }
-    ]
+    "api_url": "https://api.github.com/repos/mattpocock/skills",
+    "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+    "default_branch": "main"
   },
   {
     "repository": "obra/superpowers",
-    "stars": 330742,
+    "stars": 331175,
     "checked_on": "2026-12-01",
     "timezone": "Asia/Riyadh",
     "api_url": "https://api.github.com/repos/obra/superpowers",
@@ -95,8 +38,141 @@
     ]
   },
   {
+    "repository": "anthropics/skills",
+    "stars": 202984,
+    "checked_on": "2026-12-01",
+    "timezone": "Asia/Riyadh",
+    "api_url": "https://api.github.com/repos/anthropics/skills",
+    "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+    "default_branch": "main",
+    "evidence": [
+      {
+        "label": "Independent file-format audit",
+        "url": "https://www.solosoft.dev/post/agent-skills-validator-audit/"
+      },
+      {
+        "label": "Community discussion",
+        "url": "https://github.com/anthropics/skills/discussions/1092"
+      }
+    ]
+  },
+  {
+    "repository": "addyosmani/agent-skills",
+    "evidence": [
+      {
+        "label": "Project discussion",
+        "url": "https://github.com/addyosmani/agent-skills/issues"
+      },
+      {
+        "label": "Independent review",
+        "url": "https://aidaegis.com/en/skill/addyosmani-agent-skills/"
+      }
+    ],
+    "stars": 121710,
+    "checked_on": "2026-12-01",
+    "timezone": "Asia/Riyadh",
+    "api_url": "https://api.github.com/repos/addyosmani/agent-skills",
+    "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "default_branch": "main"
+  },
+  {
+    "repository": "coreyhaines31/marketingskills",
+    "stars": 63682,
+    "checked_on": "2026-12-01",
+    "timezone": "Asia/Riyadh",
+    "api_url": "https://api.github.com/repos/coreyhaines31/marketingskills",
+    "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
+    "default_branch": "main",
+    "evidence": [
+      {
+        "label": "Independent collection review",
+        "url": "https://marktis.com/tools/marketingskills/"
+      },
+      {
+        "label": "Community coverage",
+        "url": "https://www.reddit.com/r/claudeskills/comments/1usn2da/46_marketing_skills_for_founders_and_product/"
+      }
+    ]
+  },
+  {
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "stars": 59132,
+    "checked_on": "2026-12-01",
+    "timezone": "Asia/Riyadh",
+    "api_url": "https://api.github.com/repos/K-Dense-AI/scientific-agent-skills",
+    "commit": "4c84072e38c381581b8217a314211d24cc20a4d3",
+    "default_branch": "main",
+    "evidence": [
+      {
+        "label": "Independent collection overview",
+        "url": "https://repoquarry.dev/projects/scientific-agent-skills"
+      },
+      {
+        "label": "Community coverage",
+        "url": "https://www.reddit.com/r/BestGitHubRepos/comments/1x7kpaz/scientific_agent_skills_turn_any_ai_agent_into_an/"
+      }
+    ]
+  },
+  {
+    "repository": "github/awesome-copilot",
+    "evidence": [
+      {
+        "label": "Community contributions",
+        "url": "https://github.com/github/awesome-copilot/pulls"
+      },
+      {
+        "label": "Issue discussion",
+        "url": "https://github.com/github/awesome-copilot/issues"
+      }
+    ],
+    "stars": 41723,
+    "checked_on": "2026-12-01",
+    "timezone": "Asia/Riyadh",
+    "api_url": "https://api.github.com/repos/github/awesome-copilot",
+    "commit": "c6c7ee0fccacd621aa968a4aa2a486caafe6e794",
+    "default_branch": "main"
+  },
+  {
+    "repository": "vercel-labs/agent-skills",
+    "stars": 35269,
+    "checked_on": "2026-12-01",
+    "timezone": "Asia/Riyadh",
+    "api_url": "https://api.github.com/repos/vercel-labs/agent-skills",
+    "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+    "default_branch": "main",
+    "evidence": [
+      {
+        "label": "User experience discussion",
+        "url": "https://www.reddit.com/r/codex/comments/1r9cjba/do_agent_skills_actually_work_in_codex/"
+      },
+      {
+        "label": "Adoption and naming discussion",
+        "url": "https://github.com/vercel-labs/agent-skills/issues/112"
+      }
+    ]
+  },
+  {
+    "repository": "alirezarezvani/claude-skills",
+    "stars": 30735,
+    "checked_on": "2026-12-01",
+    "timezone": "Asia/Riyadh",
+    "api_url": "https://api.github.com/repos/alirezarezvani/claude-skills",
+    "commit": "b0f2dfc1c27038155a910f7bc045d68b6e583a93",
+    "default_branch": "main",
+    "evidence": [
+      {
+        "label": "Independent collection review",
+        "url": "https://marktis.com/tools/alirezarezvani-claude-skills/"
+      },
+      {
+        "label": "Community coverage",
+        "url": "https://www.reddit.com/r/BestGitHubRepos/comments/1wwk1zn/388_readytouse_claude_code_skills_across_20/"
+      }
+    ]
+  },
+  {
     "repository": "phuryn/pm-skills",
-    "stars": 28420,
+    "stars": 28431,
     "checked_on": "2026-12-01",
     "timezone": "Asia/Riyadh",
     "api_url": "https://api.github.com/repos/phuryn/pm-skills",
@@ -114,22 +190,22 @@
     ]
   },
   {
-    "repository": "vercel-labs/agent-skills",
-    "stars": 35237,
-    "checked_on": "2026-12-01",
-    "timezone": "Asia/Riyadh",
-    "api_url": "https://api.github.com/repos/vercel-labs/agent-skills",
-    "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-    "default_branch": "main",
+    "repository": "google/skills",
     "evidence": [
       {
-        "label": "User experience discussion",
-        "url": "https://www.reddit.com/r/codex/comments/1r9cjba/do_agent_skills_actually_work_in_codex/"
+        "label": "Google engineering update",
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/behind-the-scenes-two-months-later-how-we-ship-google-agent-skills-like-products"
       },
       {
-        "label": "Adoption and naming discussion",
-        "url": "https://github.com/vercel-labs/agent-skills/issues/112"
+        "label": "Project discussion",
+        "url": "https://github.com/google/skills/issues"
       }
-    ]
+    ],
+    "stars": 25358,
+    "checked_on": "2026-12-01",
+    "timezone": "Asia/Riyadh",
+    "api_url": "https://api.github.com/repos/google/skills",
+    "commit": "35474caa2b668a8b6900fedb2049e613955efe56",
+    "default_branch": "main"
   }
 ]
