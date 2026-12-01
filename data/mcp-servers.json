@@ -1,0 +1,506 @@
+{
+  "checked_on": "2026-12-01",
+  "star_metric": "source repository stargazers_count; null for official hosted integrations",
+  "entries": [
+    {
+      "name": "MarkItDown MCP",
+      "category": "Documents",
+      "use": "Convert files to Markdown",
+      "kind": "public_repository",
+      "source_url": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp",
+      "repo": "microsoft/markitdown",
+      "stars": 199227,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Netdata MCP",
+      "category": "Monitoring",
+      "use": "Investigate infrastructure metrics and alerts",
+      "kind": "public_repository",
+      "source_url": "https://learn.netdata.cloud/docs/welcome-to-netdata/reporting",
+      "repo": "netdata/netdata",
+      "stars": 81726,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Context7",
+      "category": "Developer docs",
+      "use": "Find current library documentation",
+      "kind": "public_repository",
+      "source_url": "https://github.com/upstash/context7",
+      "repo": "upstash/context7",
+      "stars": 65726,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Chrome DevTools MCP",
+      "category": "Browser debugging",
+      "use": "Inspect browser behavior and performance",
+      "kind": "public_repository",
+      "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "stars": 60045,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Playwright MCP",
+      "category": "Browser testing",
+      "use": "Exercise web apps and reproduce UI flows",
+      "kind": "public_repository",
+      "source_url": "https://github.com/microsoft/playwright-mcp",
+      "repo": "microsoft/playwright-mcp",
+      "stars": 40374,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "GitHub MCP",
+      "category": "Code collaboration",
+      "use": "Work with repositories and issues",
+      "kind": "public_repository",
+      "source_url": "https://github.com/github/github-mcp-server",
+      "repo": "github/github-mcp-server",
+      "stars": 34888,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "MCP Toolbox for Databases",
+      "category": "Databases",
+      "use": "Connect agents to SQL and NoSQL data",
+      "kind": "public_repository",
+      "source_url": "https://github.com/googleapis/mcp-toolbox",
+      "repo": "googleapis/mcp-toolbox",
+      "stars": 17025,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Desktop Commander",
+      "category": "Local work",
+      "use": "Search files and run terminal commands",
+      "kind": "public_repository",
+      "source_url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+      "repo": "wonderwhy-er/DesktopCommanderMCP",
+      "stars": 10489,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "AWS MCP servers",
+      "category": "Cloud",
+      "use": "Use AWS service tools and documentation",
+      "kind": "public_repository",
+      "source_url": "https://github.com/awslabs/mcp",
+      "repo": "awslabs/mcp",
+      "stars": 9978,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Firecrawl MCP",
+      "category": "Web research",
+      "use": "Search and extract web pages",
+      "kind": "public_repository",
+      "source_url": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "repo": "firecrawl/firecrawl-mcp-server",
+      "stars": 7960,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "21st MCP",
+      "category": "Interface design",
+      "use": "Find and generate React components",
+      "kind": "public_repository",
+      "source_url": "https://github.com/21st-dev/magic-mcp",
+      "repo": "21st-dev/magic-mcp",
+      "stars": 6705,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "draw.io MCP",
+      "category": "Diagrams",
+      "use": "Create editable diagrams",
+      "kind": "public_repository",
+      "source_url": "https://github.com/jgraph/drawio-mcp",
+      "repo": "jgraph/drawio-mcp",
+      "stars": 5923,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Exa MCP",
+      "category": "Web research",
+      "use": "Find and retrieve relevant sources",
+      "kind": "public_repository",
+      "source_url": "https://github.com/exa-labs/exa-mcp-server",
+      "repo": "exa-labs/exa-mcp-server",
+      "stars": 5286,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Google MCP servers",
+      "category": "Google Cloud",
+      "use": "Browse official Google MCP integrations",
+      "kind": "public_repository",
+      "source_url": "https://github.com/google/mcp",
+      "repo": "google/mcp",
+      "stars": 4752,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Notion MCP",
+      "category": "Knowledge",
+      "use": "Find and update pages and databases",
+      "kind": "public_repository",
+      "source_url": "https://github.com/makenotion/notion-mcp-server",
+      "repo": "makenotion/notion-mcp-server",
+      "stars": 4735,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Cloudflare MCP",
+      "category": "Cloud",
+      "use": "Work with Cloudflare services",
+      "kind": "public_repository",
+      "source_url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "repo": "cloudflare/mcp-server-cloudflare",
+      "stars": 4506,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "AntV Chart MCP",
+      "category": "Data visualization",
+      "use": "Create charts from data",
+      "kind": "public_repository",
+      "source_url": "https://github.com/antvis/mcp-server-chart",
+      "repo": "antvis/mcp-server-chart",
+      "stars": 4424,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "DBHub",
+      "category": "Databases",
+      "use": "Query several SQL databases",
+      "kind": "public_repository",
+      "source_url": "https://github.com/bytebase/dbhub",
+      "repo": "bytebase/dbhub",
+      "stars": 4030,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Microsoft MCP servers",
+      "category": "Microsoft cloud",
+      "use": "Browse Microsoft MCP implementations",
+      "kind": "public_repository",
+      "source_url": "https://github.com/microsoft/mcp",
+      "repo": "microsoft/mcp",
+      "stars": 3908,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Grafana MCP",
+      "category": "Monitoring",
+      "use": "Query dashboards and investigate incidents",
+      "kind": "public_repository",
+      "source_url": "https://github.com/grafana/mcp-grafana",
+      "repo": "grafana/mcp-grafana",
+      "stars": 3716,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Supabase MCP",
+      "category": "Backend",
+      "use": "Manage Supabase projects and databases",
+      "kind": "public_repository",
+      "source_url": "https://github.com/supabase/mcp",
+      "repo": "supabase/mcp",
+      "stars": 3031,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Tavily MCP",
+      "category": "Web research",
+      "use": "Search and extract current web information",
+      "kind": "public_repository",
+      "source_url": "https://github.com/tavily-ai/tavily-mcp",
+      "repo": "tavily-ai/tavily-mcp",
+      "stars": 2510,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Kubernetes MCP",
+      "category": "Cloud",
+      "use": "Inspect and manage Kubernetes workloads",
+      "kind": "public_repository",
+      "source_url": "https://github.com/containers/kubernetes-mcp-server",
+      "repo": "containers/kubernetes-mcp-server",
+      "stars": 2295,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Figma MCP guide",
+      "category": "Design to code",
+      "use": "Connect Figma design context to coding agents",
+      "kind": "public_repository",
+      "source_url": "https://github.com/figma/mcp-server-guide",
+      "repo": "figma/mcp-server-guide",
+      "stars": 2250,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Stripe MCP",
+      "category": "Payments",
+      "use": "Work with Stripe business APIs",
+      "kind": "public_repository",
+      "source_url": "https://github.com/stripe/ai",
+      "repo": "stripe/ai",
+      "stars": 2105,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Airtable",
+      "category": "Databases",
+      "use": "Work with bases and records",
+      "kind": "official_hosted",
+      "source_url": "https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Asana",
+      "category": "Project management",
+      "use": "Manage tasks and projects",
+      "kind": "official_hosted",
+      "source_url": "https://developers.asana.com/docs/using-asanas-mcp-server",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Atlassian",
+      "category": "Project management",
+      "use": "Work with Jira issues and Confluence content",
+      "kind": "official_hosted",
+      "source_url": "https://github.com/atlassian/atlassian-mcp-server",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Calendly",
+      "category": "Scheduling",
+      "use": "Manage scheduling workflows",
+      "kind": "official_hosted",
+      "source_url": "https://developer.calendly.com/calendly-mcp-server",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Canva",
+      "category": "Design",
+      "use": "Create and edit designs",
+      "kind": "official_hosted",
+      "source_url": "https://www.canva.dev/docs/apps/mcp/",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "ClickUp",
+      "category": "Project management",
+      "use": "Manage tasks and docs",
+      "kind": "official_hosted",
+      "source_url": "https://help.clickup.com/hc/en-us/articles/33335772678423-What-is-ClickUp-MCP",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Cloudflare Code Mode",
+      "category": "Cloud",
+      "use": "Use Cloudflare API through a code-mode MCP",
+      "kind": "official_hosted",
+      "source_url": "https://developers.cloudflare.com/agent-setup/command-code/",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Dropbox",
+      "category": "Files",
+      "use": "Search and manage shared files",
+      "kind": "official_hosted",
+      "source_url": "https://help.dropbox.com/integrations/connect-dropbox-to-claude",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Firebase",
+      "category": "Backend",
+      "use": "Work with Firebase project tools and docs",
+      "kind": "official_hosted",
+      "source_url": "https://firebase.google.com/docs/ai-assistance/mcp-server",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "GitLab",
+      "category": "Code collaboration",
+      "use": "Work with merge requests, issues, and pipelines",
+      "kind": "official_hosted",
+      "source_url": "https://docs.gitlab.com/user/model_context_protocol/mcp_server/",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Gmail",
+      "category": "Email",
+      "use": "Search, draft, and manage email",
+      "kind": "official_hosted",
+      "source_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Google Calendar",
+      "category": "Scheduling",
+      "use": "Check availability and manage events",
+      "kind": "official_hosted",
+      "source_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Google Docs",
+      "category": "Documents",
+      "use": "Read and edit shared documents",
+      "kind": "official_hosted",
+      "source_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Google Drive",
+      "category": "Files",
+      "use": "Find and manage Drive files",
+      "kind": "official_hosted",
+      "source_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Google Sheets",
+      "category": "Spreadsheets",
+      "use": "Work with spreadsheet data",
+      "kind": "official_hosted",
+      "source_url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "HubSpot",
+      "category": "CRM",
+      "use": "Explore CRM data and contacts",
+      "kind": "official_hosted",
+      "source_url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Linear",
+      "category": "Project management",
+      "use": "Track issues and project work",
+      "kind": "official_hosted",
+      "source_url": "https://linear.app/docs/mcp",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "monday.com",
+      "category": "Project management",
+      "use": "Manage boards and work items",
+      "kind": "official_hosted",
+      "source_url": "https://developer.monday.com/apps/docs/mondaycom-mcp-integration",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "n8n",
+      "category": "Automation",
+      "use": "Find, create, edit, and run exposed workflows",
+      "kind": "official_hosted",
+      "source_url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "PagerDuty",
+      "category": "Incidents",
+      "use": "Investigate incidents and on-call context",
+      "kind": "official_hosted",
+      "source_url": "https://developer.pagerduty.com/docs/mcp-tooling-remote-server",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Salesforce",
+      "category": "CRM",
+      "use": "Work with CRM data and actions",
+      "kind": "official_hosted",
+      "source_url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/headless-360-mcp.html",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Shopify",
+      "category": "Commerce",
+      "use": "Use Shopify developer tools and docs",
+      "kind": "official_hosted",
+      "source_url": "https://shopify.dev/docs/apps/build/devmcp",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Slack",
+      "category": "Communication",
+      "use": "Search channels and messages",
+      "kind": "official_hosted",
+      "source_url": "https://docs.slack.dev/ai/mcp-server",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Vercel",
+      "category": "Deployment",
+      "use": "Inspect projects and deployments",
+      "kind": "official_hosted",
+      "source_url": "https://vercel.com/docs/mcp/vercel-mcp",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "name": "Zapier",
+      "category": "Automation",
+      "use": "Run connected app actions",
+      "kind": "official_hosted",
+      "source_url": "https://docs.zapier.com/mcp/home",
+      "repo": null,
+      "stars": null,
+      "checked_on": "2026-12-01"
+    }
+  ]
+}

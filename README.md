@@ -10,7 +10,7 @@
 [![Topics](https://img.shields.io/badge/Topics-15-14b8a6?style=for-the-badge)](#explore-by-topic)
 [![Threshold](https://img.shields.io/badge/Source_repos-over_10k_stars-f59e0b?style=for-the-badge)](SOURCES.md)
 
-[**Explore skills**](#explore-by-topic) · [**Choose your path**](guides/STARTER_PATHS.md) · [**Check the evidence**](SOURCES.md) · [**Contribute**](CONTRIBUTING.md)
+[**Explore skills**](#explore-by-topic) · [**Explore MCPs**](#mcp-servers-for-everyday-work) · [**Choose your path**](guides/STARTER_PATHS.md) · [**Check the evidence**](SOURCES.md) · [**Contribute**](CONTRIBUTING.md)
 
 </div>
 
@@ -80,6 +80,10 @@ Each topic has **at least 10 unique entries**, purpose summaries, source links, 
 4. **Try a bounded task.** Supply context, the expected output, and a way to check the result.
 
 See the [getting-started guide](docs/GETTING_STARTED.md) for installation examples and common problems. This repository is a discovery catalog; cloning it does not install the linked skills.
+
+## MCP servers for everyday work
+
+Need your agent to work with email, code, projects, browser tools, or business apps? Explore [50 practical MCP servers](mcp/README.md): **25 public GitHub projects** sorted by repository stars and **25 official product integrations** linked to their owners' setup guides. Hosted integrations have no comparable server star count. MCP servers are listed separately from the 250 skills.
 
 ## Source collections
 
