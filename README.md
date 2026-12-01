@@ -22,6 +22,8 @@ Find reusable instructions for coding, design, product, marketing, operations, a
 
 **[Find a skill by task →](guides/GOALS.md)** · **[Compare overlapping skills →](guides/COMPARISONS.md)**
 
+The goal guide now covers 30 starting tasks, including specs, code review, accessibility, customer research, agent evaluation, and cloud data.
+
 New to skills? Try the [five-minute first exercise](docs/GETTING_STARTED.md#your-first-skill-in-five-minutes). Already know your role? Choose a small starter path:
 
 | You are | Start here | First useful outcome |
@@ -40,23 +42,35 @@ New to skills? Try the [five-minute first exercise](docs/GETTING_STARTED.md#your
 
 Each topic has **at least 10 unique entries**, purpose summaries, source links, and installation pointers. Entries appear in one topic only; related workflows may still overlap. Skills within each topic are sorted by repository stars.
 
-| Topic | What you can do | Skills |
-|---|---|:---:|
-| [🧭 Planning & delivery](topics/planning-delivery.md) | Take work from an unclear request to an agreed plan, reviewed implementation, and verified finish. | 22 |
-| [🎨 Frontend & interface design](topics/frontend-interface-design.md) | Build accessible, intentional interfaces and improve React application architecture and performance. | 17 |
-| [🏗️ Backend & architecture](topics/backend-architecture.md) | Design services, data models, integrations, and migrations with explicit technical trade-offs. | 18 |
-| [🧪 Testing & debugging](topics/testing-debugging.md) | Reproduce failures, exercise applications, and gather evidence that changes work. | 21 |
-| [☁️ Cloud & DevOps](topics/cloud-devops.md) | Plan cloud infrastructure, delivery pipelines, and service reliability. | 18 |
-| [🔐 Security & privacy](topics/security-privacy.md) | Assess application, infrastructure, dependency, and agent security workflows. | 14 |
-| [🤖 AI agents & skill engineering](topics/ai-agents-skill-engineering.md) | Create reusable skills and reliable agent systems with clear tools, handoffs, and evaluations. | 17 |
-| [💡 Product discovery & strategy](topics/product-discovery-strategy.md) | Turn customer evidence into product direction, requirements, and prioritization. | 21 |
-| [📣 Marketing & growth](topics/marketing-growth.md) | Choose audiences, channels, launch approaches, and repeatable marketing activities. | 16 |
-| [🔎 SEO & conversion optimization](topics/seo-conversion-optimization.md) | Help people discover a product and complete meaningful conversion steps. | 12 |
-| [✍️ Content & creative production](topics/content-creative-production.md) | Produce writing, advertising concepts, and branded visual artifacts. | 11 |
-| [📚 Documents & knowledge management](topics/documents-knowledge-management.md) | Create useful files and maintain structured documentation and knowledge. | 17 |
-| [🏢 Business operations & leadership](topics/business-operations-leadership.md) | Support leadership, operating processes, customer health, and commercial planning. | 12 |
-| [📊 Data analysis & machine learning](topics/data-analysis-machine-learning.md) | Explore data and construct statistical and machine-learning workflows. | 17 |
-| [🔬 Scientific research & publishing](topics/scientific-research-publishing.md) | Frame questions, evaluate evidence, and communicate research with traceable sources. | 17 |
+### Build and ship
+
+| Topic | Start with a task | Skills |
+|---|---|---:|
+| [🧭 Planning & delivery](topics/planning-delivery.md) | Plan and deliver a change | 22 |
+| [🎨 Frontend & interface design](topics/frontend-interface-design.md) | Build an accessible interface | 17 |
+| [🏗️ Backend & architecture](topics/backend-architecture.md) | Design an API or data model | 18 |
+| [🧪 Testing & debugging](topics/testing-debugging.md) | Reproduce a bug and test a fix | 21 |
+| [☁️ Cloud & DevOps](topics/cloud-devops.md) | Deploy and monitor a service | 18 |
+| [🔐 Security & privacy](topics/security-privacy.md) | Review security risks | 14 |
+| [🤖 AI agents & skill engineering](topics/ai-agents-skill-engineering.md) | Build or evaluate an agent | 17 |
+
+### Grow a product
+
+| Topic | Start with a task | Skills |
+|---|---|---:|
+| [💡 Product discovery & strategy](topics/product-discovery-strategy.md) | Research customers and shape a product | 21 |
+| [📣 Marketing & growth](topics/marketing-growth.md) | Plan a launch or campaign | 16 |
+| [🔎 SEO & conversion optimization](topics/seo-conversion-optimization.md) | Improve discovery and conversions | 12 |
+| [✍️ Content & creative production](topics/content-creative-production.md) | Create copy and visual content | 11 |
+
+### Operate and research
+
+| Topic | Start with a task | Skills |
+|---|---|---:|
+| [📚 Documents & knowledge management](topics/documents-knowledge-management.md) | Write and maintain useful documentation | 17 |
+| [🏢 Business operations & leadership](topics/business-operations-leadership.md) | Improve a process or customer handoff | 12 |
+| [📊 Data analysis & machine learning](topics/data-analysis-machine-learning.md) | Analyze data and build models | 17 |
+| [🔬 Scientific research & publishing](topics/scientific-research-publishing.md) | Review evidence and publish findings | 17 |
 
 ## Use a skill in four steps
 
